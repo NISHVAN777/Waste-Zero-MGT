@@ -1,0 +1,214 @@
+.password-toggle {
+    background: none;
+    border: none;
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    color: #888;
+    display: flex;
+    align-items: center;
+}
+
+.password-toggle:hover {
+    color: var(--primary-color);
+}
+
+.role-selector {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.role-option {
+    flex: 1;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.role-option:hover {
+    border-color: var(--primary-color);
+    background: #f9f9f9;
+}
+
+.role-option.active {
+    border-color: var(--primary-color);
+    background: #E8F5E9;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Existing styles */
+.auth-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color);
+    padding: 2rem;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.auth-card.green-theme {
+    background: #C5EEA0;
+    /* Matching the mockup light green */
+    box-shadow: none;
+    /* Mockup looks flat or subtle shadow */
+}
+
+.auth-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.green-theme h2 {
+    color: #1a1a1a;
+}
+
+.auth-subtitle {
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.green-theme p {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper svg {
+    position: absolute;
+    left: 12px;
+    color: var(--text-muted);
+}
+
+.input-wrapper input {
+    padding-left: 40px;
+}
+
+/* Green theme inputs */
+.rounded-input {
+    border-radius: 12px;
+    border: none;
+    padding: 14px;
+    background: white;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 1rem;
+}
+
+.btn-dark {
+    background-color: #125C13;
+    /* Dark Green from mockup */
+    color: white;
+    box-shadow: 0 4px 10px rgba(18, 92, 19, 0.2);
+}
+
+.btn-dark:hover {
+    background-color: #0E440F;
+}
+
+/* Code Inputs */
+.code-inputs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    gap: 8px;
+}
+
+.code-box {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    border: none;
+    background: white;
+    color: #333;
+    font-weight: bold;
+}
+
+.resend-text {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.resend-text a {
+    color: #d32f2f;
+    /* Reddish for "Resend it" as in mockup? Or maintain theme. Mockup has red question mark maybe? Mockup text "Resend it" is red */
+    color: #D84315;
+    font-weight: 600;
+}
+
+.back-link {
+    margin-top: 2rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.auth-footer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.animated {
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
